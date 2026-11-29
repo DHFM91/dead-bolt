@@ -2,8 +2,8 @@
 
 **Three locks. One way out.**
 
-A bad homage to Resident Evil that takes about 5 minutes to beat, with speedrun mechanics baked in: a run timer,
-splits for every key, and an end screen that judges your aim. Comedy ensues, presumably.
+A bad homage to Resident Evil that takes about 5 minutes to beat. It has speedrun mechanics baked into it: a run
+timer, splits for every key, and end-of-run stats. Comedy ensues, presumably.
 
 ## Download
 
@@ -11,8 +11,7 @@ Go to **[Releases](../../releases)** and grab `DeadBolt-v1.0-windows.zip`.
 
 1. Unzip the whole folder anywhere (don't run it from inside the zip).
 2. Double-click `DeadBolt.exe`.
-3. Windows will probably say "Windows protected your PC", because the game isn't code-signed (that costs money,
-   and this game costs nothing). Click **More info**, then **Run anyway**.
+3. Windows will probably say "Windows protected your PC", because the game isn't code-signed. Click **More info**, then **Run anyway**.
 
 Windows 10/11, 64-bit, and a graphics card that supports Vulkan.
 
@@ -23,8 +22,8 @@ Shift sprint · Space jump · F flashlight · E use/open · Tab inventory · H h
 
 ## Versions
 
-- **v1.0**: the one from the stream. Three keys, one mansion, too many zombies.
-- **v2.0** (coming): a map, moodier lighting, and extra locks in each wing so fewer rooms are dead ends.
+- **v1.0**: the version from the stream. Three keys, one mansion.
+- **v2.0** (coming): a map, more ambient lighting, and extra locks in each wing so fewer rooms are dead ends.
 
 ## Disclaimer
 
