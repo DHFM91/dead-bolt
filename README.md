@@ -9,7 +9,7 @@ timer, splits for every key and puzzle, and end-of-run stats. Comedy ensues, pre
 
 Go to **[Releases](../../releases)** and grab the zip for your computer.
 
-### Windows: `DeadBolt-v2.0-windows.zip`
+### Windows: `DeadBolt-v3.0-windows.zip`
 
 1. Unzip the whole folder anywhere (don't run it from inside the zip).
 2. Double-click `DeadBolt.exe`.
@@ -17,7 +17,7 @@ Go to **[Releases](../../releases)** and grab the zip for your computer.
 
 Windows 10/11, 64-bit, and a graphics card that supports Vulkan.
 
-### Mac: `DeadBolt-v2.0-mac.zip`
+### Mac: `DeadBolt-v3.0-mac.zip`
 
 1. Unzip it. You get a folder called `Dead Bolt`; keep everything inside it together.
 2. Double-click `Play Dead Bolt.command`. macOS says it can't verify the file: click **Done**.
@@ -34,6 +34,7 @@ Shift sprint · Space jump · F flashlight · E use/open · Tab inventory · H h
 
 ## Versions
 
+- **v3.0**: a new creature, the Reaper, much faster and relentless; faster dogs that crash in through the windows; every enemy attacks 25% faster; dying adds 45 seconds to your time.
 - **v2.0**: a puzzle in each wing, two new enemies (the Ballast and zombie dogs), harder hits, a map, seven speedrun splits, all-new sound, and a Mac version.
 - **v1.0**: the version from the stream. Three keys, one mansion.
 
